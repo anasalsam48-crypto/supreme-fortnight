@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tesla UI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>s
+  <div id="app">
+    <div id="sidebar">
+      <button onclick="alert('Navigation')">🧭 Navigation</button>
+      <button onclick="alert('Music')">🎵 Music</button>
+      <button onclick="alert('Camera')">📷 Camera</button>
+    </div>
+    <div id="main">
+      <div id="map"></div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDNIMK5n09eQactHuhsqzZomcj-0Gyv_NA&callback=initMap"></script>
+</body>
+</html>ß
